@@ -1,3 +1,4 @@
+# Companion article: https://www.aiobs.cloud/opentelemetry-genai-semantic-conventions-llm-spans/
 # otel-collector-genai.yaml — traces with content stripped, metrics kept whole
 receivers:
   otlp:
